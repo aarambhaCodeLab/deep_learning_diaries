@@ -10,12 +10,12 @@ Progress of my deep learning journey where I have created notebooks each for a c
 
 ## Tools Used
 
--Python
--TensorFlow
--scikit-learn
--NLTK
--pandas
--Matplotlib
+- Python
+- TensorFlow
+- scikit-learn
+- NLTK
+- pandas
+- Matplotlib
 
 ## Datasets
 
